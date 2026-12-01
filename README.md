@@ -266,6 +266,7 @@ Weight Space Learning is a research perspective that shifts focus from studying 
 - **[TMLR 23]** Meta-Learning via Classifier(-free) Diffusion Guidance [[PDF](https://arxiv.org/abs/2210.08942?utm_source=chatgpt.com)]
 - **[MM 25]** Text2Weight: Bridging Natural Language and Neural Network Weight Spaces [[PDF](https://arxiv.org/abs/2508.13633)]
 - **[2025]** Continual Adaptation: Environment-Conditional Parameter Generation for Object Detection in Dynamic Scenarios [[PDF](https://arxiv.org/abs/2506.24063)]
+- **[NeurIPS 26]** Program-as-Weights: A Programming Paradigm for Fuzzy Functions [[PDF](https://arxiv.org/abs/2607.02512)] [[Code](https://github.com/programasweights/compiler)]
 
 #### Real-Time Weight Optimization
 
