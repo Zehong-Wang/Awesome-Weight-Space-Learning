@@ -370,6 +370,7 @@ Weight Space Learning is a research perspective that shifts focus from studying 
 - Predicting Neural Network Accuracy from Weights [[PDF](https://arxiv.org/abs/2002.11448)] [[Code](https://github.com/google-research/google-research/tree/master/dnn_predict_accuracy)]
 - **[NeurIPS 21]** Self-supervised representation learning on neural network weights for model characteristic prediction [[PDF](https://arxiv.org/abs/2110.15288)] [[Code](https://github.com/HSG-AIML/NeurIPS_2021-Weight_Space_Learning)]
 - **[ICML 24]** Learning Useful Representations of Recurrent Neural Network Weight Matrices [[PDF](https://arxiv.org/abs/2403.11998)]
+- Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? [[PDF](https://arxiv.org/abs/2612.04093)] [[Code](https://github.com/HeartyHaven/Bench-DoReMi)]
 
 
 ## Others
